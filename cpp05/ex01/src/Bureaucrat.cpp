@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Bureaucrat.cpp                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fiheaton <fiheaton@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: fiheaton <fiheaton@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/19 16:41:43 by fiheaton          #+#    #+#             */
-/*   Updated: 2026/07/01 18:08:57 by fiheaton         ###   ########.fr       */
+/*   Updated: 2026/11/23 12:32:33 by fiheaton         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,6 +55,7 @@ void	Bureaucrat::SignForm(Form& SignForm){
 	}
 	catch (std::exception& e){
 		std::cout << this->getName() << " couldn't sign " << SignForm.getName() << " because " << e.what() << std::endl;
+		return ;
 	}
 	std::cout << this->getName() << " signed " << SignForm.getName() << std::endl;
 }

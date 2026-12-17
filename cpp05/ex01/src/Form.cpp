@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Form.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fiheaton <fiheaton@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: fiheaton <fiheaton@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/01 15:58:07 by fiheaton          #+#    #+#             */
-/*   Updated: 2026/07/01 18:23:23 by fiheaton         ###   ########.fr       */
+/*   Updated: 2026/11/23 12:29:19 by fiheaton         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ Form::Form(std::string name, int SignGrade, int ExecGrade) : _name(name), _grade
 	if (SignGrade > 150 || ExecGrade > 150){
 		throw GradeTooHighException();
 	}
-	if (SignGrade < 1 || ExecGrade > 150){
+	if (SignGrade < 1 || ExecGrade < 1){
 		throw GradeTooLowException();
 	}
 	this->_isSigned = false;

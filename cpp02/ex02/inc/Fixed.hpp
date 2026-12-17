@@ -6,7 +6,7 @@
 /*   By: fiheaton <fiheaton@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/01/19 17:45:53 by fheaton-          #+#    #+#             */
-/*   Updated: 2026/05/17 22:53:14 by fiheaton         ###   ########.fr       */
+/*   Updated: 2026/05/17 23:28:37 by fiheaton         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,23 +35,19 @@ class Fixed{
 		bool operator<=(const Fixed &original) const;
 		bool operator==(const Fixed &original) const;
 		bool operator!=(const Fixed &original) const;
-
 		Fixed operator+(const Fixed &original) const;
 		Fixed operator-(const Fixed &original) const;
 		Fixed operator*(const Fixed &original) const;
 		Fixed operator/(const Fixed &original) const;
-
 		Fixed operator++(void);
 		Fixed operator++(int);
 		Fixed operator--(void);
 		Fixed operator--(int);
-
 		static Fixed &min(Fixed &a, Fixed &b);
 		static const Fixed& min(const Fixed &a, const Fixed &b);
 		static Fixed &max(Fixed &a, Fixed &b);
 		static const Fixed &max(const Fixed &a, const Fixed &b);
 
-		
 		int getRawBits( void ) const;
 		void setRawBits( int const raw );
 		float toFloat() const;

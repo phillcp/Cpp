@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fiheaton <fiheaton@student.42lisboa.com    +#+  +:+       +#+        */
+/*   By: fiheaton <fiheaton@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/19 16:58:14 by fiheaton          #+#    #+#             */
-/*   Updated: 2026/07/01 18:21:00 by fiheaton         ###   ########.fr       */
+/*   Updated: 2026/11/23 12:34:02 by fiheaton         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,9 +55,9 @@ int main()
 	b.SignForm(c);
 	std::cout << c.getIsSigned() << std::endl;
 	std::cout << std::endl;
-	std::cout << d.getIsSigned() << std::endl;
+	std::cout << "Is Form2 signed: " << d.getIsSigned() << std::endl;
 	d = c;
-	std::cout << d.getIsSigned() << std::endl;
+	std::cout << "Is Form2 signed: " << d.getIsSigned() << std::endl;
 	std::cout << std::endl;
 	
 	return 0;
